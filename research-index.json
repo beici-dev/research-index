@@ -42,9 +42,11 @@
     {
       "id": "li-clay-db",
       "question": "碳酸盐黏土型锂矿数据库",
-      "status": "idea",
+      "status": "building",
       "priority": "P0",
-      "repos": [],
+      "repos": [
+        "https://github.com/beici-dev/li-clay-db"
+      ],
       "doi": "",
       "chapter": "",
       "notes": "",

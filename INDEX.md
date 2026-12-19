@@ -1,13 +1,10 @@
 # 研究索引
 
-idea 1 · building 1 · published 21 · blocked 2
+building 2 · published 21 · blocked 2
 
-## idea（1）
+## building（2）
 
-- **[P0] li-clay-db**：碳酸盐黏土型锂矿数据库
-
-## building（1）
-
+- **[P0] li-clay-db**：碳酸盐黏土型锂矿数据库；仓库：https://github.com/beici-dev/li-clay-db
 - **[P0] research-index**：研究索引（控制塔）；仓库：https://github.com/beici-dev/research-index
 
 ## published（21）
