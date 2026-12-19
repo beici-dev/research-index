@@ -1,0 +1,86 @@
+#!/usr/bin/env python3
+"""ri · 个人研究索引
+
+用法:
+    ri add --id assay --question "可验证科研栈" --repo https://... --status published --priority P0
+    ri update --id assay --status merged --doi 10.xxxx/yyyy
+    ri list [--status blocked]
+    ri report [--out index.md]
+
+默认文件：./research-index.json（用 --file 指定别的）。
+"""
+from __future__ import annotations
+
+import argparse
+import sys
+
+from research_index import PRIORITIES, STATUSES, Entry, load, report, save, upsert
+
+
+def _common(p: argparse.ArgumentParser) -> None:
+    p.add_argument("--id", required=True)
+    p.add_argument("--question")
+    p.add_argument("--status", choices=STATUSES)
+    p.add_argument("--priority", choices=PRIORITIES)
+    p.add_argument("--repo", action="append")
+    p.add_argument("--doi")
+    p.add_argument("--chapter")
+    p.add_argument("--notes")
+
+
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser(prog="ri", description="个人研究索引")
+    ap.add_argument("--file", default="research-index.json")
+    sub = ap.add_subparsers(dest="cmd", required=True)
+
+    _common(sub.add_parser("add", help="新增一条"))
+    _common(sub.add_parser("update", help="更新一条"))
+    p = sub.add_parser("list", help="列出")
+    p.add_argument("--status", choices=STATUSES)
+    p = sub.add_parser("report", help="生成 Markdown 报告")
+    p.add_argument("--out")
+
+    args = ap.parse_args(argv)
+    entries = load(args.file)
+
+    if args.cmd == "add":
+        if not args.question:
+            sys.exit("add 需要 --question")
+        if any(e.id == args.id for e in entries):
+            sys.exit(f"已存在：{args.id}（用 update）")
+        entries = upsert(entries, Entry(
+            id=args.id, question=args.question, status=args.status or "idea",
+            priority=args.priority or "P1", repos=args.repo or [],
+            doi=args.doi or "", chapter=args.chapter or "", notes=args.notes or ""))
+    elif args.cmd == "update":
+        old = next((e for e in entries if e.id == args.id), None)
+        if old is None:
+            sys.exit(f"不存在：{args.id}")
+        entries = upsert(entries, Entry(
+            id=old.id, question=args.question or old.question,
+            status=args.status or old.status, priority=args.priority or old.priority,
+            repos=args.repo if args.repo else old.repos,
+            doi=args.doi or old.doi, chapter=args.chapter or old.chapter,
+            notes=args.notes or old.notes))
+    elif args.cmd == "list":
+        for e in sorted(entries, key=lambda e: (e.priority, e.id)):
+            if args.status and e.status != args.status:
+                continue
+            print(f"{e.priority} {e.status:<10} {e.id:<24} {e.question[:60]}")
+    elif args.cmd == "report":
+        text = report(entries)
+        if args.out:
+            with open(args.out, "w", encoding="utf-8") as f:
+                f.write(text)
+            print(f"已写入 {args.out}")
+        else:
+            print(text, end="")
+
+    if args.cmd in ("add", "update"):
+        save(args.file, entries)
+        print(f"已保存 {args.file}（{len(entries)} 条）")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

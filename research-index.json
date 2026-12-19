@@ -1,0 +1,327 @@
+{
+  "entries": [
+    {
+      "id": "assay",
+      "question": "可验证科研栈（旗舰）",
+      "status": "published",
+      "priority": "P0",
+      "repos": [
+        "https://github.com/beici-dev/assay"
+      ],
+      "doi": "",
+      "chapter": "",
+      "notes": "",
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "beici-core",
+      "question": "六件工具共享的数据核心",
+      "status": "published",
+      "priority": "P0",
+      "repos": [
+        "https://github.com/beici-dev/beici-core"
+      ],
+      "doi": "",
+      "chapter": "",
+      "notes": "",
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "cd-isotope",
+      "question": "Cd 双稀释剂约简骨架",
+      "status": "published",
+      "priority": "P0",
+      "repos": [
+        "https://github.com/beici-dev/cd-isotope"
+      ],
+      "doi": "",
+      "chapter": "",
+      "notes": "",
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "li-clay-db",
+      "question": "碳酸盐黏土型锂矿数据库",
+      "status": "idea",
+      "priority": "P0",
+      "repos": [],
+      "doi": "",
+      "chapter": "",
+      "notes": "",
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "lims-lite",
+      "question": "本地样品台账",
+      "status": "published",
+      "priority": "P0",
+      "repos": [
+        "https://github.com/beici-dev/lims-lite"
+      ],
+      "doi": "",
+      "chapter": "",
+      "notes": "",
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "research-index",
+      "question": "研究索引（控制塔）",
+      "status": "building",
+      "priority": "P0",
+      "repos": [
+        "https://github.com/beici-dev/research-index"
+      ],
+      "doi": "",
+      "chapter": "",
+      "notes": "",
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "clay-xrd",
+      "question": "黏土 XRD 峰识别",
+      "status": "published",
+      "priority": "P1",
+      "repos": [
+        "https://github.com/beici-dev/clay-xrd"
+      ],
+      "doi": "",
+      "chapter": "",
+      "notes": "",
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "coda-lite",
+      "question": "成分数据分析",
+      "status": "published",
+      "priority": "P1",
+      "repos": [
+        "https://github.com/beici-dev/coda-lite"
+      ],
+      "doi": "",
+      "chapter": "",
+      "notes": "",
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "fe-mn-sedchem",
+      "question": "Fe-Mn 富集可预测性应用研究",
+      "status": "published",
+      "priority": "P1",
+      "repos": [
+        "https://github.com/beici-dev/fe-mn-sedchem"
+      ],
+      "doi": "",
+      "chapter": "",
+      "notes": "",
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "geochem-project-template",
+      "question": "地球化学项目模板",
+      "status": "published",
+      "priority": "P1",
+      "repos": [
+        "https://github.com/beici-dev/geochem-project-template"
+      ],
+      "doi": "",
+      "chapter": "",
+      "notes": "",
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "geoveribench",
+      "question": "地学 AI 确定性基准（27 任务）",
+      "status": "published",
+      "priority": "P1",
+      "repos": [
+        "https://github.com/beici-dev/geoveribench"
+      ],
+      "doi": "",
+      "chapter": "",
+      "notes": "",
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "llama-cpp-33961",
+      "question": "上游：LLAMA_BUILD_SERVER=OFF",
+      "status": "blocked",
+      "priority": "P1",
+      "repos": [
+        "https://github.com/ggml-org/llama.cpp/pull/33961"
+      ],
+      "doi": "",
+      "chapter": "",
+      "notes": "",
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "mapcheck",
+      "question": "空间预测的诚实评估",
+      "status": "published",
+      "priority": "P1",
+      "repos": [
+        "https://github.com/beici-dev/mapcheck"
+      ],
+      "doi": "",
+      "chapter": "",
+      "notes": "",
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "pykrige-319",
+      "question": "上游：PyKrige 内存修复",
+      "status": "blocked",
+      "priority": "P1",
+      "repos": [
+        "https://github.com/GeoStat-Framework/PyKrige/pull/319"
+      ],
+      "doi": "",
+      "chapter": "",
+      "notes": "",
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "sedmix",
+      "question": "沉积物来源混合反演",
+      "status": "published",
+      "priority": "P1",
+      "repos": [
+        "https://github.com/beici-dev/sedmix"
+      ],
+      "doi": "",
+      "chapter": "",
+      "notes": "",
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "bc-prospectivity",
+      "question": "空间 ML 三重膨胀",
+      "status": "published",
+      "priority": "P2",
+      "repos": [
+        "https://github.com/beici-dev/bc-prospectivity"
+      ],
+      "doi": "",
+      "chapter": "",
+      "notes": "",
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "claimforge",
+      "question": "数字出处闸门",
+      "status": "published",
+      "priority": "P2",
+      "repos": [
+        "https://github.com/beici-dev/claimforge"
+      ],
+      "doi": "",
+      "chapter": "",
+      "notes": "",
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "grainstat",
+      "question": "粒度统计",
+      "status": "published",
+      "priority": "P2",
+      "repos": [
+        "https://github.com/beici-dev/grainstat"
+      ],
+      "doi": "",
+      "chapter": "",
+      "notes": "",
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "minform",
+      "question": "矿物分子式重算",
+      "status": "published",
+      "priority": "P2",
+      "repos": [
+        "https://github.com/beici-dev/minform"
+      ],
+      "doi": "",
+      "chapter": "",
+      "notes": "",
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "op1-pipeline",
+      "question": "26 阶段研究流水线",
+      "status": "published",
+      "priority": "P2",
+      "repos": [
+        "https://github.com/beici-dev/op1-pipeline"
+      ],
+      "doi": "",
+      "chapter": "",
+      "notes": "",
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "ore-aggregation",
+      "question": "成矿微粒聚集模型链",
+      "status": "published",
+      "priority": "P2",
+      "repos": [
+        "https://github.com/beici-dev/ore-aggregation"
+      ],
+      "doi": "",
+      "chapter": "",
+      "notes": "",
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "petrocalc",
+      "question": "岩石学计算",
+      "status": "published",
+      "priority": "P2",
+      "repos": [
+        "https://github.com/beici-dev/petrocalc"
+      ],
+      "doi": "",
+      "chapter": "",
+      "notes": "",
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "sciagent",
+      "question": "手稿审计工作台",
+      "status": "published",
+      "priority": "P2",
+      "repos": [
+        "https://github.com/beici-dev/sciagent"
+      ],
+      "doi": "",
+      "chapter": "",
+      "notes": "",
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "sedchem",
+      "question": "海洋沉积物地球化学汇编",
+      "status": "published",
+      "priority": "P2",
+      "repos": [
+        "https://github.com/beici-dev/sedchem"
+      ],
+      "doi": "",
+      "chapter": "",
+      "notes": "",
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "spatial-cv-lab",
+      "question": "空间 CV 受控实验",
+      "status": "published",
+      "priority": "P2",
+      "repos": [
+        "https://github.com/beici-dev/spatial-cv-lab"
+      ],
+      "doi": "",
+      "chapter": "",
+      "notes": "",
+      "updated": "2026-12-20"
+    }
+  ]
+}
