@@ -9,7 +9,7 @@ building 2 · published 21 · blocked 2
 
 ## published（21）
 
-- **[P0] assay**：可验证科研栈（旗舰）；仓库：https://github.com/beici-dev/assay
+- **[P0] assay**：可验证科研栈（旗舰）；仓库：https://github.com/beici-dev/assay；DOI：10.5281/zenodo.25430550；v0.2.1；JOSS 材料已备好，2027-06 后可投
 - **[P0] beici-core**：六件工具共享的数据核心；仓库：https://github.com/beici-dev/beici-core
 - **[P0] cd-isotope**：Cd 双稀释剂约简骨架；仓库：https://github.com/beici-dev/cd-isotope
 - **[P0] lims-lite**：本地样品台账；仓库：https://github.com/beici-dev/lims-lite
