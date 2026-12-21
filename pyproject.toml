@@ -6,6 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "research-index"
 version = "0.1.0"
 description = "A personal research index: question -> repositories -> status -> DOI -> thesis chapter."
+keywords = ["research index", "provenance", "json"]
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.10"
@@ -14,3 +15,7 @@ authors = [{ name = "beici-dev" }]
 [tool.setuptools]
 script-files = ["ri"]
 packages = []
+
+[project.urls]
+Repository = "https://github.com/beici-dev/research-index"
+Documentation = "https://github.com/beici-dev/research-index#readme"
