@@ -1,5 +1,7 @@
 # research-index
 
+[![CI](https://github.com/beici-dev/research-index/actions/workflows/ci.yml/badge.svg)](https://github.com/beici-dev/research-index/actions/workflows/ci.yml)
+
 > 个人研究索引：问题 → 仓库 → 状态 → DOI → 章节。
 
 一条记录回答一个问题，并把它关联到代码、论文、状态和学位论文章节。JSON 存储，Markdown 报告，零依赖。
