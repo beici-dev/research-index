@@ -39,8 +39,21 @@ def load(path: str | Path) -> list[Entry]:
     p = Path(path)
     if not p.is_file():
         return []
-    data = json.loads(p.read_text(encoding="utf-8"))
-    return [Entry(**e) for e in data.get("entries", [])]
+    try:
+        data = json.loads(p.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as e:
+        raise ValueError(f"无法读取索引 {p}：{e}") from e
+    if not isinstance(data, dict) or not isinstance(data.get("entries", []), list):
+        raise ValueError(f"索引格式错误 {p}：需要包含 entries 数组")
+    out = []
+    for i, e in enumerate(data.get("entries", [])):
+        if not isinstance(e, dict):
+            raise ValueError(f"索引格式错误 {p}：第 {i} 条不是对象")
+        try:
+            out.append(Entry(**e))
+        except (TypeError, ValueError) as exc:
+            raise ValueError(f"索引格式错误 {p}：第 {i} 条无效（{exc}）") from exc
+    return out
 
 
 def save(path: str | Path, entries: list[Entry]) -> None:

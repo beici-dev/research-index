@@ -41,7 +41,10 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--out")
 
     args = ap.parse_args(argv)
-    entries = load(args.file)
+    try:
+        entries = load(args.file)
+    except ValueError as e:
+        sys.exit(str(e))
 
     if args.cmd == "add":
         if not args.question:

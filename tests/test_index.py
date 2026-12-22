@@ -61,6 +61,13 @@ class IndexTest(Base):
         r = self.ri("add", "--id", "x", "--question", "q", "--status", "nope")
         self.assertEqual(r.returncode, 2)
 
+    def test_corrupt_file_fails_cleanly(self):
+        Path(self.db).write_text("{not json", encoding="utf-8")
+        r = self.ri("list")
+        self.assertEqual(r.returncode, 1)
+        self.assertIn("无法读取索引", r.stderr)
+        self.assertNotIn("Traceback", r.stderr)
+
 
 if __name__ == "__main__":
     unittest.main()
